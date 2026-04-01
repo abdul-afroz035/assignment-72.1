@@ -159,6 +159,8 @@ function TodoLayout() {
         </>
       )}
 
+      <h1 className='text-xs text-slate-700 font-serif mx-10 mt-10 p-1'>DEVELOPED BY - ABDUL AFROZ</h1>
+
     </div>
 
 
